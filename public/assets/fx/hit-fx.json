@@ -1,0 +1,46 @@
+{
+  "image": "assets/fx/hit-fx.png",
+  "size": {
+    "w": 1024,
+    "h": 768
+  },
+  "note": "Comic impact VFX (GPT Image 2.0, chroma-keyed from #00FF00). One-shot effects rendered at the hit contact point; each frame is centered art with its own padding.",
+  "frames": {
+    "punch_light": {
+      "x": 98,
+      "y": 120,
+      "w": 243,
+      "h": 148
+    },
+    "punch_heavy": {
+      "x": 341,
+      "y": 62,
+      "w": 341,
+      "h": 265
+    },
+    "kick_finisher": {
+      "x": 682,
+      "y": 31,
+      "w": 324,
+      "h": 326
+    },
+    "bat_impact": {
+      "x": 38,
+      "y": 434,
+      "w": 252,
+      "h": 278
+    },
+    "boss_hit": {
+      "x": 369,
+      "y": 411,
+      "w": 285,
+      "h": 292
+    },
+    "sparks": {
+      "x": 696,
+      "y": 423,
+      "w": 261,
+      "h": 280
+    }
+  }
+}

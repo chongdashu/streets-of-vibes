@@ -1,0 +1,13 @@
+{
+  "status_code": 200,
+  "headers": {
+    "date": "Wed, 24 Jun 2026 21:35:58 GMT",
+    "content-type": "application/json",
+    "content-length": "454",
+    "connection": "close",
+    "vary": "origin, access-control-request-method, access-control-request-headers",
+    "access-control-allow-credentials": "true",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-robots-tag": "noindex"
+  }
+}

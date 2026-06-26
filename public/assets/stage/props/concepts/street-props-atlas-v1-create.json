@@ -1,0 +1,10 @@
+{
+  "status": "IN_QUEUE",
+  "request_id": "019efb8e-19bf-7741-925f-ff8d3edf789c",
+  "response_url": "https://queue.fal.run/openai/gpt-image-2/requests/019efb8e-19bf-7741-925f-ff8d3edf789c",
+  "status_url": "https://queue.fal.run/openai/gpt-image-2/requests/019efb8e-19bf-7741-925f-ff8d3edf789c/status",
+  "cancel_url": "https://queue.fal.run/openai/gpt-image-2/requests/019efb8e-19bf-7741-925f-ff8d3edf789c/cancel",
+  "logs": null,
+  "metrics": {},
+  "queue_position": 1
+}

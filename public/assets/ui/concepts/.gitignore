@@ -1,0 +1,4 @@
+# Heavy fal iteration intermediates — keep prompts (*.txt) tracked for provenance,
+# ignore the large output PNGs and base64-laden run/meta JSON.
+*-output-*.png
+*.json

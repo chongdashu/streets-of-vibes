@@ -1,0 +1,829 @@
+{
+  "$schema": "https://example.local/phaser-starter-assets.schema.json",
+  "version": 3,
+  "generatedAt": "template-v3",
+  "description": "Canonical catalog for starter public assets, generated runtime textures, editable config resources, and sample levels.",
+  "publicAssets": {
+    "images": [
+      {
+        "id": "quest-tiles-atlas",
+        "kind": "image",
+        "path": "tiles/quest/atlas-transparent.png",
+        "url": "/assets/tiles/quest/atlas-transparent.png",
+        "width": 1536,
+        "height": 1024,
+        "alpha": true,
+        "usage": "Transparent quest platformer tiles, props, hazards, collectibles, and object references",
+        "phaser": {
+          "load": "image",
+          "key": "quest-tiles-atlas"
+        }
+      },
+      {
+        "id": "quest-ui-atlas",
+        "kind": "image",
+        "path": "ui/quest/ui-atlas-transparent.png",
+        "url": "/assets/ui/quest/ui-atlas-transparent.png",
+        "width": 1536,
+        "height": 1024,
+        "alpha": true,
+        "usage": "Transparent quest HUD portraits, health bars, coin counters, and status icons",
+        "phaser": {
+          "load": "image",
+          "key": "quest-ui-atlas"
+        }
+      },
+      {
+        "id": "street-props-atlas",
+        "kind": "image",
+        "path": "stage/props/street-props-atlas.png",
+        "url": "/assets/stage/props/street-props-atlas.png",
+        "width": 1088,
+        "height": 608,
+        "alpha": true,
+        "usage": "Transparent street brawler destructible props atlas; 6 props x 2 states (top row normal, bottom row damaged)",
+        "phaser": {
+          "load": "image",
+          "key": "street-props"
+        }
+      },
+      {
+        "id": "street-boss-anchor-w",
+        "kind": "image",
+        "path": "street-boss/anchor-w.png",
+        "url": "/assets/street-boss/anchor-w.png",
+        "width": 1024,
+        "height": 1024,
+        "alpha": true,
+        "anchor": {
+          "x": 0.5,
+          "y": 0.99609375
+        },
+        "anchorPixels": {
+          "x": 128,
+          "y": 255
+        },
+        "usage": "Street Boss heavy-brute enemy west-facing anchor reference (spriterrific 0.12.1, high-fidelity)",
+        "phaser": {
+          "load": "image",
+          "key": "street-boss-anchor-w"
+        }
+      }
+    ],
+    "spritesheets": [
+      {
+        "id": "street-boss-idle",
+        "kind": "spritesheet",
+        "path": "street-boss/idle.png",
+        "url": "/assets/street-boss/idle.png",
+        "frameWidth": 256,
+        "frameHeight": 256,
+        "frames": 12,
+        "columns": 5,
+        "margin": 0,
+        "spacing": 0,
+        "anchor": {
+          "x": 0.5,
+          "y": 0.99609375
+        },
+        "anchorPixels": {
+          "x": 128,
+          "y": 255
+        },
+        "animation": {
+          "key": "street-boss-idle",
+          "action": "idle",
+          "frameRate": 8,
+          "repeat": -1
+        },
+        "usage": "Street Boss enemy idle (i2v grok-imagine, finalize-runtime grounded)",
+        "phaser": {
+          "load": "spritesheet",
+          "key": "street-boss-idle"
+        }
+      },
+      {
+        "id": "street-boss-walk",
+        "kind": "spritesheet",
+        "path": "street-boss/walk.png",
+        "url": "/assets/street-boss/walk.png",
+        "frameWidth": 256,
+        "frameHeight": 256,
+        "frames": 8,
+        "columns": 5,
+        "margin": 0,
+        "spacing": 0,
+        "anchor": {
+          "x": 0.5,
+          "y": 0.99609375
+        },
+        "anchorPixels": {
+          "x": 128,
+          "y": 255
+        },
+        "animation": {
+          "key": "street-boss-walk",
+          "action": "walk",
+          "frameRate": 8,
+          "repeat": -1
+        },
+        "usage": "Street Boss enemy slow heavy walk (i2v grok-imagine, finalize-runtime grounded)",
+        "phaser": {
+          "load": "spritesheet",
+          "key": "street-boss-walk"
+        }
+      },
+      {
+        "id": "street-boss-attack",
+        "kind": "spritesheet",
+        "path": "street-boss/attack.png",
+        "url": "/assets/street-boss/attack.png",
+        "frameWidth": 256,
+        "frameHeight": 256,
+        "frames": 8,
+        "columns": 5,
+        "margin": 0,
+        "spacing": 0,
+        "anchor": {
+          "x": 0.5,
+          "y": 0.99609375
+        },
+        "anchorPixels": {
+          "x": 128,
+          "y": 255
+        },
+        "animation": {
+          "key": "street-boss-attack",
+          "action": "attack",
+          "frameRate": 10,
+          "repeat": 0
+        },
+        "usage": "Street Boss enemy heavy overhead slam attack (i2v grok-imagine, finalize-runtime grounded)",
+        "phaser": {
+          "load": "spritesheet",
+          "key": "street-boss-attack"
+        }
+      },
+      {
+        "id": "street-boss-chest-pound",
+        "kind": "spritesheet",
+        "path": "street-boss/chest-pound.png",
+        "url": "/assets/street-boss/chest-pound.png",
+        "frameWidth": 256,
+        "frameHeight": 256,
+        "frames": 8,
+        "columns": 5,
+        "margin": 0,
+        "spacing": 0,
+        "anchor": {
+          "x": 0.5,
+          "y": 0.99609375
+        },
+        "anchorPixels": {
+          "x": 128,
+          "y": 255
+        },
+        "animation": {
+          "key": "street-boss-chest-pound",
+          "action": "chest-pound",
+          "frameRate": 10,
+          "repeat": 0
+        },
+        "usage": "Street Boss cutscene entrance taunt — defiant chest pound (i2v grok-imagine, finalize-runtime grounded)",
+        "phaser": {
+          "load": "spritesheet",
+          "key": "street-boss-chest-pound"
+        }
+      },
+      {
+        "id": "street-boss-hurt",
+        "kind": "spritesheet",
+        "path": "street-boss/hurt.png",
+        "url": "/assets/street-boss/hurt.png",
+        "frameWidth": 256,
+        "frameHeight": 256,
+        "frames": 6,
+        "columns": 5,
+        "margin": 0,
+        "spacing": 0,
+        "anchor": {
+          "x": 0.5,
+          "y": 0.99609375
+        },
+        "anchorPixels": {
+          "x": 128,
+          "y": 255
+        },
+        "animation": {
+          "key": "street-boss-hurt",
+          "action": "hurt",
+          "frameRate": 10,
+          "repeat": 0
+        },
+        "usage": "Street Boss enemy hurt/flinch (i2v grok-imagine, finalize-runtime grounded)",
+        "phaser": {
+          "load": "spritesheet",
+          "key": "street-boss-hurt"
+        }
+      },
+      {
+        "id": "street-boss-knockdown",
+        "kind": "spritesheet",
+        "path": "street-boss/knockdown.png",
+        "url": "/assets/street-boss/knockdown.png",
+        "frameWidth": 256,
+        "frameHeight": 256,
+        "frames": 12,
+        "columns": 5,
+        "margin": 0,
+        "spacing": 0,
+        "anchor": {
+          "x": 0.5,
+          "y": 0.99609375
+        },
+        "anchorPixels": {
+          "x": 128,
+          "y": 255
+        },
+        "animation": {
+          "key": "street-boss-knockdown",
+          "action": "knockdown",
+          "frameRate": 12,
+          "repeat": 0
+        },
+        "usage": "Street Boss enemy knockdown fall to back (i2v grok-imagine, finalize-runtime grounded)",
+        "phaser": {
+          "load": "spritesheet",
+          "key": "street-boss-knockdown"
+        }
+      },
+      {
+        "id": "street-boss-get-up",
+        "kind": "spritesheet",
+        "path": "street-boss/get-up.png",
+        "url": "/assets/street-boss/get-up.png",
+        "frameWidth": 256,
+        "frameHeight": 256,
+        "frames": 12,
+        "columns": 5,
+        "margin": 0,
+        "spacing": 0,
+        "anchor": {
+          "x": 0.5,
+          "y": 0.99609375
+        },
+        "anchorPixels": {
+          "x": 128,
+          "y": 255
+        },
+        "animation": {
+          "key": "street-boss-get-up",
+          "action": "get-up",
+          "frameRate": 12,
+          "repeat": 0
+        },
+        "usage": "Street Boss enemy get-up rise from knockdown (i2v wan-2.7 end-reference, finalize-runtime grounded)",
+        "phaser": {
+          "load": "spritesheet",
+          "key": "street-boss-get-up"
+        }
+      }
+    ],
+    "audio": [
+      {
+        "id": "theme-music",
+        "kind": "audio",
+        "category": "music",
+        "path": "audio/music/theme.mp3",
+        "url": "/assets/audio/music/theme.mp3",
+        "durationSeconds": 45,
+        "volume": 0.44,
+        "loop": true,
+        "usage": "Looping menu and gameplay theme",
+        "phaser": {
+          "load": "audio",
+          "key": "theme-music"
+        }
+      },
+      {
+        "id": "hero-jump",
+        "kind": "audio",
+        "category": "sfx",
+        "path": "audio/sfx/hero-jump.mp3",
+        "url": "/assets/audio/sfx/hero-jump.mp3",
+        "durationSeconds": 0.75,
+        "volume": 0.48,
+        "loop": false,
+        "usage": "Hero jump takeoff cue",
+        "phaser": {
+          "load": "audio",
+          "key": "hero-jump"
+        }
+      },
+      {
+        "id": "hero-land",
+        "kind": "audio",
+        "category": "sfx",
+        "path": "audio/sfx/hero-land.mp3",
+        "url": "/assets/audio/sfx/hero-land.mp3",
+        "durationSeconds": 0.65,
+        "volume": 0.42,
+        "loop": false,
+        "usage": "Hero landing on grassy stone cue",
+        "phaser": {
+          "load": "audio",
+          "key": "hero-land"
+        }
+      },
+      {
+        "id": "hero-step",
+        "kind": "audio",
+        "category": "sfx",
+        "path": "audio/sfx/hero-step.mp3",
+        "url": "/assets/audio/sfx/hero-step.mp3",
+        "durationSeconds": 0.55,
+        "volume": 0.24,
+        "loop": false,
+        "usage": "Hero footstep on grassy stone cue",
+        "phaser": {
+          "load": "audio",
+          "key": "hero-step"
+        }
+      },
+      {
+        "id": "coin-pickup",
+        "kind": "audio",
+        "category": "sfx",
+        "path": "audio/sfx/coin-pickup.mp3",
+        "url": "/assets/audio/sfx/coin-pickup.mp3",
+        "durationSeconds": 0.75,
+        "volume": 0.55,
+        "loop": false,
+        "usage": "Gold coin pickup chime",
+        "phaser": {
+          "load": "audio",
+          "key": "coin-pickup"
+        }
+      },
+      {
+        "id": "spike-hit",
+        "kind": "audio",
+        "category": "sfx",
+        "path": "audio/sfx/spike-hit.mp3",
+        "url": "/assets/audio/sfx/spike-hit.mp3",
+        "durationSeconds": 0.75,
+        "volume": 0.56,
+        "loop": false,
+        "usage": "Red spike hazard hit cue",
+        "phaser": {
+          "load": "audio",
+          "key": "spike-hit"
+        }
+      },
+      {
+        "id": "level-complete",
+        "kind": "audio",
+        "category": "sfx",
+        "path": "audio/sfx/level-complete.mp3",
+        "url": "/assets/audio/sfx/level-complete.mp3",
+        "durationSeconds": 2.2,
+        "volume": 0.62,
+        "loop": false,
+        "usage": "Level completion portal fanfare",
+        "phaser": {
+          "load": "audio",
+          "key": "level-complete"
+        }
+      },
+      {
+        "id": "ui-confirm",
+        "kind": "audio",
+        "category": "sfx",
+        "path": "audio/sfx/ui-confirm.mp3",
+        "url": "/assets/audio/sfx/ui-confirm.mp3",
+        "durationSeconds": 0.5,
+        "volume": 0.38,
+        "loop": false,
+        "usage": "Fantasy menu confirmation cue",
+        "phaser": {
+          "load": "audio",
+          "key": "ui-confirm"
+        }
+      },
+      {
+        "id": "brawler-theme",
+        "kind": "audio",
+        "category": "music",
+        "path": "audio/music/brawler-theme.mp3",
+        "url": "/assets/audio/music/brawler-theme.mp3",
+        "durationSeconds": 60,
+        "volume": 0.3,
+        "loop": true,
+        "usage": "Looping arcadey battle theme for the brawler stage",
+        "phaser": {
+          "load": "audio",
+          "key": "brawler-theme"
+        }
+      },
+      {
+        "id": "punch-light",
+        "kind": "audio",
+        "category": "sfx",
+        "path": "audio/sfx/punch-light.mp3",
+        "url": "/assets/audio/sfx/punch-light.mp3",
+        "durationSeconds": 0.48,
+        "volume": 0.5,
+        "loop": false,
+        "usage": "Player light punch (combo step 1)",
+        "phaser": {
+          "load": "audio",
+          "key": "punch-light"
+        }
+      },
+      {
+        "id": "punch-heavy",
+        "kind": "audio",
+        "category": "sfx",
+        "path": "audio/sfx/punch-heavy.mp3",
+        "url": "/assets/audio/sfx/punch-heavy.mp3",
+        "durationSeconds": 0.6,
+        "volume": 0.58,
+        "loop": false,
+        "usage": "Player heavy punch (combo step 2)",
+        "phaser": {
+          "load": "audio",
+          "key": "punch-heavy"
+        }
+      },
+      {
+        "id": "kick-finisher",
+        "kind": "audio",
+        "category": "sfx",
+        "path": "audio/sfx/kick-finisher.mp3",
+        "url": "/assets/audio/sfx/kick-finisher.mp3",
+        "durationSeconds": 0.8,
+        "volume": 0.68,
+        "loop": false,
+        "usage": "Player kick finisher / aerial kick",
+        "phaser": {
+          "load": "audio",
+          "key": "kick-finisher"
+        }
+      },
+      {
+        "id": "bat-swing",
+        "kind": "audio",
+        "category": "sfx",
+        "path": "audio/sfx/bat-swing.mp3",
+        "url": "/assets/audio/sfx/bat-swing.mp3",
+        "durationSeconds": 0.6,
+        "volume": 0.6,
+        "loop": false,
+        "usage": "Baseball bat swing impact",
+        "phaser": {
+          "load": "audio",
+          "key": "bat-swing"
+        }
+      },
+      {
+        "id": "enemy-hit",
+        "kind": "audio",
+        "category": "sfx",
+        "path": "audio/sfx/enemy-hit.mp3",
+        "url": "/assets/audio/sfx/enemy-hit.mp3",
+        "durationSeconds": 0.48,
+        "volume": 0.5,
+        "loop": false,
+        "usage": "Generic body-hit impact when a fighter is struck",
+        "phaser": {
+          "load": "audio",
+          "key": "enemy-hit"
+        }
+      },
+      {
+        "id": "knockdown-thud",
+        "kind": "audio",
+        "category": "sfx",
+        "path": "audio/sfx/knockdown-thud.mp3",
+        "url": "/assets/audio/sfx/knockdown-thud.mp3",
+        "durationSeconds": 0.68,
+        "volume": 0.6,
+        "loop": false,
+        "usage": "Body hitting the ground on knockdown",
+        "phaser": {
+          "load": "audio",
+          "key": "knockdown-thud"
+        }
+      },
+      {
+        "id": "boss-chest-pound",
+        "kind": "audio",
+        "category": "sfx",
+        "path": "audio/sfx/boss-chest-pound.mp3",
+        "url": "/assets/audio/sfx/boss-chest-pound.mp3",
+        "durationSeconds": 1.36,
+        "volume": 0.75,
+        "loop": false,
+        "usage": "Boss chest-pound entrance taunt",
+        "phaser": {
+          "load": "audio",
+          "key": "boss-chest-pound"
+        }
+      },
+      {
+        "id": "boss-smash",
+        "kind": "audio",
+        "category": "sfx",
+        "path": "audio/sfx/boss-smash.mp3",
+        "url": "/assets/audio/sfx/boss-smash.mp3",
+        "durationSeconds": 0.88,
+        "volume": 0.78,
+        "loop": false,
+        "usage": "Boss heavy smash attack",
+        "phaser": {
+          "load": "audio",
+          "key": "boss-smash"
+        }
+      },
+      {
+        "id": "prop-break",
+        "kind": "audio",
+        "category": "sfx",
+        "path": "audio/sfx/prop-break.mp3",
+        "url": "/assets/audio/sfx/prop-break.mp3",
+        "durationSeconds": 0.7,
+        "volume": 0.6,
+        "loop": false,
+        "usage": "Destructible prop crunch/smash when punched",
+        "phaser": {
+          "load": "audio",
+          "key": "prop-break"
+        }
+      }
+    ],
+    "config": [
+      {
+        "id": "starter-game-config",
+        "kind": "json",
+        "path": "config/game-config.json",
+        "url": "/assets/config/game-config.json",
+        "usage": "Runtime tuning values edited from the debug shell"
+      },
+      {
+        "id": "starter-input-map",
+        "kind": "json",
+        "path": "config/input-map.json",
+        "url": "/assets/config/input-map.json",
+        "usage": "Action-oriented input map reference"
+      },
+      {
+        "id": "starter-actor-bounds",
+        "kind": "json",
+        "path": "config/actor-bounds.json",
+        "url": "/assets/config/actor-bounds.json",
+        "usage": "Visual and collision bounds metadata for the sample actor"
+      },
+      {
+        "id": "character-gym-config",
+        "kind": "json",
+        "path": "../configs/character-gym.json",
+        "url": "/configs/character-gym.json",
+        "usage": "Persistent editable character animation and bounds metadata exported from the Character Gym"
+      },
+      {
+        "id": "background-gym-config",
+        "kind": "json",
+        "path": "../configs/background-gym.json",
+        "url": "/configs/background-gym.json",
+        "usage": "Persistent editable parallax layer metadata exported from the Background Gym"
+      },
+      {
+        "id": "tile-atlas-manifest",
+        "kind": "json",
+        "path": "tiles/quest/atlas-transparent.manifest.json",
+        "url": "/assets/tiles/quest/atlas-transparent.manifest.json",
+        "usage": "Frame bounds manifest for the transparent quest tile atlas"
+      },
+      {
+        "id": "quest-ui-atlas-manifest",
+        "kind": "json",
+        "path": "ui/quest/ui-atlas-transparent.manifest.json",
+        "url": "/assets/ui/quest/ui-atlas-transparent.manifest.json",
+        "usage": "Frame bounds manifest for the transparent quest HUD UI atlas"
+      },
+      {
+        "id": "tile-gym-config",
+        "kind": "json",
+        "path": "../configs/tile-gym.json",
+        "url": "/configs/tile-gym.json",
+        "usage": "Persistent editable tile collision and hit bounds metadata exported from the Tile Gym"
+      },
+      {
+        "id": "starter-object-metadata",
+        "kind": "json",
+        "path": "config/object-metadata.json",
+        "url": "/assets/config/object-metadata.json",
+        "usage": "Object category and bounds metadata for starter objects"
+      },
+      {
+        "id": "street-props-manifest",
+        "kind": "json",
+        "path": "stage/props/street-props.manifest.json",
+        "url": "/assets/stage/props/street-props.manifest.json",
+        "usage": "Per-prop frame rects (normal + damaged), anchors, and hurt footprints for the street props atlas"
+      },
+      {
+        "id": "prop-gym-config",
+        "kind": "json",
+        "path": "../configs/prop-gym.json",
+        "url": "/configs/prop-gym.json",
+        "usage": "Persistent editable prop anchor and hurt-footprint overrides exported from the Prop Gym"
+      }
+    ],
+    "levels": [
+      {
+        "id": "starter-level-index",
+        "kind": "json",
+        "path": "levels/index.json",
+        "url": "/assets/levels/index.json",
+        "usage": "Playable starter level catalog"
+      },
+      {
+        "id": "editor-playground",
+        "kind": "json",
+        "path": "levels/editor-playground.json",
+        "url": "/assets/levels/editor-playground.json",
+        "usage": "Editable scrolling playground level"
+      }
+    ]
+  },
+  "generatedAssets": [
+    {
+      "id": "ui-button",
+      "kind": "generated-texture",
+      "source": "src/game/generatedAssets.ts",
+      "width": 320,
+      "height": 60,
+      "usage": "menu button background"
+    },
+    {
+      "id": "ui-button-active",
+      "kind": "generated-texture",
+      "source": "src/game/generatedAssets.ts",
+      "width": 320,
+      "height": 60,
+      "usage": "selected menu button background"
+    },
+    {
+      "id": "ui-panel",
+      "kind": "generated-texture",
+      "source": "src/game/generatedAssets.ts",
+      "width": 520,
+      "height": 420,
+      "usage": "settings panel background"
+    },
+    {
+      "id": "sample-actor",
+      "kind": "generated-texture",
+      "source": "src/game/generatedAssets.ts",
+      "width": 42,
+      "height": 54,
+      "usage": "neutral starter actor"
+    },
+    {
+      "id": "sample-platform",
+      "kind": "generated-texture",
+      "source": "src/game/generatedAssets.ts",
+      "width": 180,
+      "height": 38,
+      "usage": "neutral starter platform tile"
+    },
+    {
+      "id": "sample-pickup",
+      "kind": "generated-texture",
+      "source": "src/game/generatedAssets.ts",
+      "width": 28,
+      "height": 28,
+      "usage": "neutral starter collectible"
+    },
+    {
+      "id": "sample-exit",
+      "kind": "generated-texture",
+      "source": "src/game/generatedAssets.ts",
+      "width": 70,
+      "height": 112,
+      "usage": "neutral starter level exit"
+    },
+    {
+      "id": "sample-hazard",
+      "kind": "generated-texture",
+      "source": "src/game/generatedAssets.ts",
+      "width": 56,
+      "height": 30,
+      "usage": "neutral starter hazard"
+    },
+    {
+      "id": "sample-bg-sky",
+      "kind": "generated-texture",
+      "source": "src/game/generatedAssets.ts",
+      "width": 1280,
+      "height": 720,
+      "usage": "generated sky/background layer"
+    },
+    {
+      "id": "sample-bg-far",
+      "kind": "generated-texture",
+      "source": "src/game/generatedAssets.ts",
+      "width": 1280,
+      "height": 720,
+      "usage": "generated far parallax layer"
+    },
+    {
+      "id": "sample-bg-mid",
+      "kind": "generated-texture",
+      "source": "src/game/generatedAssets.ts",
+      "width": 1280,
+      "height": 720,
+      "usage": "generated mid parallax layer"
+    },
+    {
+      "id": "starter-jump",
+      "kind": "generated-audio",
+      "source": "src/game/core/audio.ts",
+      "durationSeconds": 0.08,
+      "usage": "generated jump cue"
+    },
+    {
+      "id": "starter-pickup",
+      "kind": "generated-audio",
+      "source": "src/game/core/audio.ts",
+      "durationSeconds": 0.1,
+      "usage": "generated pickup cue"
+    },
+    {
+      "id": "starter-complete",
+      "kind": "generated-audio",
+      "source": "src/game/core/audio.ts",
+      "durationSeconds": 0.18,
+      "usage": "generated level complete cue"
+    },
+    {
+      "id": "starter-deny",
+      "kind": "generated-audio",
+      "source": "src/game/core/audio.ts",
+      "durationSeconds": 0.12,
+      "usage": "generated blocked/deny cue"
+    }
+  ],
+  "metadataExamples": {
+    "image": {
+      "id": "example-background",
+      "kind": "image",
+      "path": "backgrounds/example-background.png",
+      "url": "/assets/backgrounds/example-background.png",
+      "width": 1280,
+      "height": 720,
+      "phaser": {
+        "load": "image",
+        "key": "example-background"
+      }
+    },
+    "spritesheet": {
+      "id": "example-character-idle",
+      "kind": "spritesheet",
+      "path": "characters/example/idle.png",
+      "url": "/assets/characters/example/idle.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8,
+      "margin": 0,
+      "spacing": 0,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "animation": {
+        "key": "example-character-idle",
+        "frameRate": 8,
+        "repeat": -1
+      },
+      "phaser": {
+        "load": "spritesheet",
+        "key": "example-character-idle"
+      }
+    },
+    "audio": {
+      "id": "example-confirm",
+      "kind": "audio",
+      "path": "sfx/example-confirm.mp3",
+      "url": "/assets/sfx/example-confirm.mp3",
+      "durationSeconds": 0.4,
+      "volume": 0.5,
+      "loop": false,
+      "phaser": {
+        "load": "audio",
+        "key": "example-confirm"
+      }
+    }
+  }
+}

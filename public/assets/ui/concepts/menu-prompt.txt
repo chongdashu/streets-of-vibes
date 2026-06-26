@@ -1,0 +1,9 @@
+Stylized 16:9 background art for a beat-'em-up game's main menu. Atmospheric, moody, NOT busy — designed so menu text reads clearly on top.
+
+SCENE: an inner-city street at night seen in a side-on, slightly receding perspective — graffiti-covered brick buildings with glowing pink and cyan neon signs, a bar and a pawn shop, fire escapes, stacked crates and trash cans on cracked sidewalks, wet asphalt reflecting colorful neon, a distant glowing city skyline under a deep starry blue night sky.
+
+FOCAL FIGURE: the lone hero — a muscular street brawler in a white tank top, blue jeans and red fingerless gloves, brown spiky hair — stands small in the mid-distance toward the RIGHT, seen mostly from behind / three-quarter back, about to walk into the fight. He is a small accent, not the main subject.
+
+STYLE: cinematic, moody, bold saturated retro-arcade palette, 90s arcade illustration style, high detail, strong vignette.
+
+COMPOSITION: keep the LEFT half and the CENTER darker and quieter (deep shadow, simple wall / sky) so bright menu buttons read clearly over them; concentrate the neon detail toward the edges and lower third. Do NOT render any text, words, letters, logo, or UI elements.

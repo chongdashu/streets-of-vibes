@@ -1,0 +1,15 @@
+A single video-game HUD sprite sheet / UI atlas for a Streets of Rage 4 style beat-'em-up, on a FULLY TRANSPARENT background. Hand-painted comic-book art style, bold black ink outlines, cel-shaded shading, gritty neon-noir palette with magenta and cyan accents. Flat front-facing UI elements (orthographic, no perspective, no scene), arranged like a clean sprite sheet on an invisible grid with generous padding between every element so each can be sliced out. No background scenery, no drop shadows cast on the canvas, crisp clean edges.
+
+Elements, clearly separated, do NOT overlap:
+
+1) TOP-LEFT — PLAYER PORTRAIT: a square shoulders-up bust portrait of the hero (short brown hair, white tank top, red fingerless gloves, determined confident face) set inside an angular chrome-and-neon frame badge with a small cyan accent.
+
+2) TOP, right of the player portrait — PLAYER HEALTH BAR: a long horizontal health bar with an ornate angular metal frame and pointed end-caps. The INTERIOR of the bar is EMPTY and HOLLOW — a dark recessed empty slot with NO fill color inside, left open so the game engine can fill it later. Do not paint any green/yellow/red liquid inside.
+
+3) MIDDLE-LEFT — PUNK ENEMY PORTRAIT: a smaller square bust portrait of a street punk (red bandana, stubble, sleeveless brown leather vest, sneering) in a smaller simpler dark metal frame. Right of it, a SHORTER and THINNER minor health bar with a simple frame and an EMPTY HOLLOW transparent interior, no fill color.
+
+4) BELOW THAT — BOSS PORTRAIT: a smaller square bust portrait of the boss (bald, heavily muscled, scarred intimidating face, dark spiked wristband collar) in a menacing dark frame with red accents. Right of it, a SHORTER minor health bar, slightly more ornate, with red-tinted frame and an EMPTY HOLLOW transparent interior, no fill color.
+
+5) RIGHT SIDE — a bold comic-style "GO" indicator: the word GO in chunky yellow letters with a thick red outline, plus a separate bright flashing-style chevron ARROW pointing to the right.
+
+Only the word "GO" appears as text. No other text, no numbers, no watermark, no logo. No gradient liquid inside any bar — all bars are empty hollow frames.

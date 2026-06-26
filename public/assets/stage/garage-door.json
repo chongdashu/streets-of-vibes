@@ -1,0 +1,25 @@
+{
+  "description": "Garage roller-door OPENING animation (closed -> rolled fully up). Overlay prop for buildings-garage.png. Play forward during the boss reveal; reverse playback closes the door.",
+  "image": "garage-door.png",
+  "frameWidth": 576,
+  "frameHeight": 432,
+  "frames": 12,
+  "columns": 5,
+  "rows": 3,
+  "fps": 12,
+  "loop": false,
+  "frameOrder": "left-to-right, top-to-bottom; frame 0 = fully closed, frame 11 = fully open",
+  "opaque": true,
+  "anchorInPanel": {
+    "x": 475,
+    "y": 583,
+    "width": 576,
+    "height": 432
+  },
+  "panel": {
+    "image": "buildings-garage.png",
+    "width": 1536,
+    "height": 1024
+  },
+  "notes": "anchorInPanel is the door crop's pixel rectangle within buildings-garage.png (top-left x,y + width,height). Draw the current animation frame at exactly that rectangle (no scaling needed; frame size == rect size) to overlay the door. Frames are opaque over the door/wall; the revealed interior is dark. Closing is reverse playback (frame 11 -> 0)."
+}

@@ -1,0 +1,91 @@
+{
+  "timestamp": "2026-06-24T21:34:13Z",
+  "task_slug": "street-props-atlas",
+  "provider": "fal",
+  "model_alias": "gpt-image-2-t2i",
+  "family": "gpt-image-2",
+  "endpoint_id": "openai/gpt-image-2",
+  "task_type": "text-to-image",
+  "status": "completed",
+  "prompt_text": "A sprite-sheet atlas of street props for a gritty neon-noir side-scrolling beat-'em-up game. Render in a richly-shaded 3D-rendered style matching a nighttime city: weathered metal, grime, rust, graffiti tags, lit by cool blue and hot pink/purple neon rim light.\n\nArrange exactly 12 objects in a clean, evenly-spaced 2-row by 6-column grid. Every object is fully separated with clear empty gaps around it; none touch or overlap; consistent scale and eye level.\n\nTOP ROW = 6 props in PRISTINE intact condition, left to right:\n(1) metal trash can with lid, (2) rusty oil drum / barrel, (3) fire hydrant, (4) USPS-style street mailbox, (5) coin-operated newspaper vending box, (6) wooden shipping crate.\n\nBOTTOM ROW = the SAME 6 props in the SAME columns directly below, now BADLY DAMAGED as if punched and smashed:\n(1) trash can dented with lid knocked off and trash spilling out, (2) oil drum crushed and leaking, (3) fire hydrant snapped open and spraying water, (4) mailbox dented with its door hanging open, (5) newspaper box smashed with broken glass and papers scattering, (6) wooden crate splintered and broken apart into planks.\n\nEach object centered in its grid cell, shown in a consistent slight 3/4 side view so it reads as a clean game sprite. Even, neutral lighting.\n\nBackground: completely flat solid chroma green #00FF00 filling the entire frame. Absolutely no gradient, no texture, no vignette, no cast shadows on the background, and no green light spilling onto the objects. Objects must have crisp, clean edges for easy background removal.",
+  "prompt_hash": "f9a15d7805e9e6e29760fc3fcf207e3fb6a9c188b014fac124505976d912c139",
+  "input_source": {
+    "image_files": [],
+    "image_urls": [],
+    "input_image_field": null
+  },
+  "resolved_arguments": {
+    "num_images": 1,
+    "image_size": "landscape_16_9",
+    "output_format": "png",
+    "quality": "high",
+    "prompt": "A sprite-sheet atlas of street props for a gritty neon-noir side-scrolling beat-'em-up game. Render in a richly-shaded 3D-rendered style matching a nighttime city: weathered metal, grime, rust, graffiti tags, lit by cool blue and hot pink/purple neon rim light.\n\nArrange exactly 12 objects in a clean, evenly-spaced 2-row by 6-column grid. Every object is fully separated with clear empty gaps around it; none touch or overlap; consistent scale and eye level.\n\nTOP ROW = 6 props in PRISTINE intact condition, left to right:\n(1) metal trash can with lid, (2) rusty oil drum / barrel, (3) fire hydrant, (4) USPS-style street mailbox, (5) coin-operated newspaper vending box, (6) wooden shipping crate.\n\nBOTTOM ROW = the SAME 6 props in the SAME columns directly below, now BADLY DAMAGED as if punched and smashed:\n(1) trash can dented with lid knocked off and trash spilling out, (2) oil drum crushed and leaking, (3) fire hydrant snapped open and spraying water, (4) mailbox dented with its door hanging open, (5) newspaper box smashed with broken glass and papers scattering, (6) wooden crate splintered and broken apart into planks.\n\nEach object centered in its grid cell, shown in a consistent slight 3/4 side view so it reads as a clean game sprite. Even, neutral lighting.\n\nBackground: completely flat solid chroma green #00FF00 filling the entire frame. Absolutely no gradient, no texture, no vignette, no cast shadows on the background, and no green light spilling onto the objects. Objects must have crisp, clean edges for easy background removal."
+  },
+  "preset_defaults": {
+    "num_images": 1,
+    "image_size": "landscape_4_3",
+    "output_format": "png",
+    "quality": "high"
+  },
+  "explicit_overrides": {
+    "image_size": "landscape_16_9",
+    "output_format": "png",
+    "quality": "high"
+  },
+  "headers": {
+    "X-Fal-Store-IO": "1",
+    "x-app-fal-disable-fallback": "true"
+  },
+  "request_id": "019efb8e-19bf-7741-925f-ff8d3edf789c",
+  "output_files": [
+    "public/assets/stage/props/concepts/street-props-atlas-v1-output-01.png"
+  ],
+  "output_urls": [
+    "https://v3b.fal.media/files/b/0a9fa155/Zpn5i29ne2EckG1y9-Z1j_d2w9Ks2S.png"
+  ],
+  "estimated_cost": {
+    "estimate_type": "unit_price",
+    "total_cost": 1,
+    "currency": "USD"
+  },
+  "estimated_cost_method": "unit_price",
+  "reconciled_cost": null,
+  "cost_currency": "USD",
+  "raw_files": {
+    "create_json": "public/assets/stage/props/concepts/street-props-atlas-v1-create.json",
+    "create_meta_json": "public/assets/stage/props/concepts/street-props-atlas-v1-create-meta.json",
+    "status_json": "public/assets/stage/props/concepts/street-props-atlas-v1-status.json",
+    "status_meta_json": "public/assets/stage/props/concepts/street-props-atlas-v1-status-meta.json",
+    "final_json": "public/assets/stage/props/concepts/street-props-atlas-v1-final.json",
+    "final_meta_json": "public/assets/stage/props/concepts/street-props-atlas-v1-final-meta.json"
+  },
+  "notes": [],
+  "completed_at": "2026-06-24T21:36:00Z",
+  "billable_units_header": "0.1054",
+  "request_headers_seen": {
+    "status": {
+      "date": "Wed, 24 Jun 2026 21:35:58 GMT",
+      "content-type": "application/json",
+      "content-length": "454",
+      "connection": "close",
+      "vary": "origin, access-control-request-method, access-control-request-headers",
+      "access-control-allow-credentials": "true",
+      "strict-transport-security": "max-age=31536000; includeSubDomains",
+      "x-robots-tag": "noindex"
+    },
+    "result": {
+      "date": "Wed, 24 Jun 2026 21:35:58 GMT",
+      "content-type": "application/json",
+      "content-length": "216",
+      "connection": "close",
+      "x-fal-billable-units": "0.1054",
+      "x-fal-served-from": "855387b5-446f-41e3-966d-19598a00170c",
+      "x-envoy-upstream-service-time": "100647",
+      "x-fal-request-id": "019efb8e-19bf-7741-925f-ff8d3edf789c",
+      "vary": "origin, access-control-request-method, access-control-request-headers",
+      "access-control-allow-credentials": "true",
+      "strict-transport-security": "max-age=31536000; includeSubDomains",
+      "x-robots-tag": "noindex"
+    }
+  }
+}

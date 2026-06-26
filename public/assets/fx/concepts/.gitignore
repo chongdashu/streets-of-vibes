@@ -1,0 +1,7 @@
+# Heavy fal iteration intermediates — keep prompts (*.txt) tracked for provenance,
+# ignore the large output PNGs, base64-laden run/meta JSON, i2v videos/logs, and plates.
+*-output-*.png
+*.json
+*.mp4
+*.log
+plates/

@@ -1,0 +1,39 @@
+{
+  "note": "Animated hit VFX strips (Grok i2v from hit-fx bursts, chroma-keyed). Each PNG is a horizontal strip of `frames` cells; play once at `fps` as a one-shot at the contact point, scaling by displayScale * a base size. displayScale is relative (kick biggest).",
+  "frameWidth": 200,
+  "frameHeight": 200,
+  "fps": 24,
+  "oneShot": true,
+  "effects": {
+    "punch_light": {
+      "image": "assets/fx/anim/punch_light.png",
+      "frames": 6,
+      "displayScale": 0.55
+    },
+    "punch_heavy": {
+      "image": "assets/fx/anim/punch_heavy.png",
+      "frames": 6,
+      "displayScale": 0.85
+    },
+    "kick_finisher": {
+      "image": "assets/fx/anim/kick_finisher.png",
+      "frames": 6,
+      "displayScale": 1.2
+    },
+    "bat_impact": {
+      "image": "assets/fx/anim/bat_impact.png",
+      "frames": 6,
+      "displayScale": 0.85
+    },
+    "boss_hit": {
+      "image": "assets/fx/anim/boss_hit.png",
+      "frames": 6,
+      "displayScale": 1.0
+    },
+    "sparks": {
+      "image": "assets/fx/anim/sparks.png",
+      "frames": 6,
+      "displayScale": 0.75
+    }
+  }
+}

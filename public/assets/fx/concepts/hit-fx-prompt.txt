@@ -1,0 +1,13 @@
+A 2D video-game VFX sprite sheet of comic-book impact / hit effects for a Streets of Rage 4 style beat-'em-up, arranged as a clean 3x2 grid of 6 SEPARATE effects on a perfectly flat solid chroma-key green background, hex #00FF00. The background is pure #00FF00 everywhere that is not an effect: NO gradients, NO cast shadows on the background, NO texture, NO vignette, and absolutely NO green used anywhere inside the effects themselves (avoid green spill on the edges).
+
+Hand-painted comic-book style with bold black ink outlines and cel-shaded shading, punchy saturated colors — white-hot cores, bright yellow, orange, red, and electric cyan/blue accents. Each effect is a single self-contained impact burst, centered in its own grid cell with generous empty green padding all around it so each can be cut out individually; the effects never touch or overlap. Flat front-facing graphics, no perspective, no scene, no characters, no ground.
+
+The 6 effects:
+1) LIGHT PUNCH impact — a small sharp white-and-cyan star-flash with a few short radiating spikes.
+2) HEAVY PUNCH impact — a bigger bold white-and-yellow starburst with thick black-outlined impact spikes and a couple of short motion streaks.
+3) KICK FINISHER impact — a large explosive orange-and-red burst with a radiating shockwave ring and dramatic jagged spikes; the most powerful-looking effect.
+4) BAT SWING impact — a sharp diagonal white slash arc crossing a hard yellow impact star at the contact point.
+5) BOSS HIT ON PLAYER — a heavy, menacing crimson and dark-red shock burst with jagged spikes, reading as a painful blow being taken.
+6) HIT SPARKS — a scatter of small white and electric-blue spark stars, a generic light-hit twinkle.
+
+No text, no letters, no numbers, no onomatopoeia, no words, no logos, no watermark. Solid flat #00FF00 fills every pixel that is not part of an effect.
